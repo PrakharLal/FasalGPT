@@ -80,7 +80,9 @@ export function Header() {
           <Button variant="ghost" size="icon" aria-label="User account">
             <CircleUser className="h-5 w-5" />
           </Button>
-          <Button>Get Started</Button>
+          <Link href="#dashboard">
+            <Button>Get Started</Button>
+          </Link>
         </div>
       </div>
     </header>

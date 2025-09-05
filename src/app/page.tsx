@@ -13,7 +13,7 @@ export default function Home() {
       <Header />
       <main className="flex-1">
         <Hero />
-        <div className="container mx-auto px-4 py-8">
+        <div className="container mx-auto px-4 py-8" id="dashboard">
           <div className="grid grid-cols-1 gap-6 md:grid-cols-2 xl:grid-cols-4">
             <div className="xl:col-span-3">
               <SpectralHealthMap />
@@ -27,13 +27,19 @@ export default function Home() {
             <div className="md:col-span-2 xl:col-span-2">
               <SoilConditions />
             </div>
-            <div className="xl:col-span-4">
+            <div id="features" className="xl:col-span-4">
               <VegetationStressCard />
             </div>
             <div className="xl:col-span-4">
               <PestRiskZonesCard />
             </div>
           </div>
+        </div>
+        <div id="pricing" className="min-h-[50vh] flex items-center justify-center">
+          <h2 className="text-3xl font-bold">Pricing coming soon</h2>
+        </div>
+        <div id="contact" className="min-h-[50vh] flex items-center justify-center">
+           <h2 className="text-3xl font-bold">Contact us section coming soon</h2>
         </div>
       </main>
     </div>

@@ -56,7 +56,7 @@ export function TemporalTrendsChart() {
               domain={[0.5, 0.9]}
             />
             <ChartTooltip content={<ChartTooltipContent />} />
-            <Bar dataKey="ndvi" fill="var(--color-ndvi)" radius={4} />
+            <Bar dataKey="ndvi" fill="hsl(var(--chart-1))" radius={4} />
           </BarChart>
         </ChartContainer>
       </CardContent>

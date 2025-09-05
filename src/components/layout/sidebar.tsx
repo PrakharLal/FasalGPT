@@ -17,7 +17,6 @@ import {
   FileText,
   LayoutDashboard,
   Settings,
-  Sprout,
 } from 'lucide-react';
 import { Logo } from '@/components/icons';
 

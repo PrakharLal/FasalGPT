@@ -15,24 +15,24 @@ export default function Home() {
       <SidebarInset>
         <Header />
         <main className="flex-1 p-4 sm:p-6">
-          <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
-            <div className="lg:col-span-2">
+          <div className="grid grid-cols-1 gap-6 md:grid-cols-2 xl:grid-cols-4">
+            <div className="xl:col-span-3">
               <SpectralHealthMap />
             </div>
-            <div className="lg:col-span-1">
-              <TemporalTrendsChart />
-            </div>
-            <div className="lg:col-span-3">
-              <VegetationStressCard />
-            </div>
-            <div className="lg:col-span-3">
-              <PestRiskZonesCard />
-            </div>
-            <div className="lg:col-span-1">
+            <div className="xl:col-span-1">
               <AnomalyAlerts />
             </div>
-            <div className="lg:col-span-2">
+            <div className="md:col-span-2 xl:col-span-2">
+               <TemporalTrendsChart />
+            </div>
+            <div className="md:col-span-2 xl:col-span-2">
               <SoilConditions />
+            </div>
+             <div className="xl:col-span-4">
+              <VegetationStressCard />
+            </div>
+            <div className="xl:col-span-4">
+              <PestRiskZonesCard />
             </div>
           </div>
         </main>

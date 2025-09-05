@@ -27,7 +27,7 @@ export function Header() {
         <DropdownMenuTrigger asChild>
           <Button variant="secondary" size="icon" className="rounded-full">
             <Avatar>
-              <AvatarImage src="https://picsum.photos/50/50" alt="User avatar" data-ai-hint="person face" />
+              <AvatarImage src="https://picsum.photos/50/50" alt="User avatar" data-ai-hint="indian farmer" />
               <AvatarFallback>
                 <CircleUser className="h-5 w-5" />
               </AvatarFallback>

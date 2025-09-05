@@ -1,12 +1,12 @@
-import { AlertTriangle, Droplets, Wind } from 'lucide-react';
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import { AlertTriangle, Droplets, Wind, Bug } from 'lucide-react';
+import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 
 const alerts = [
   {
     id: 1,
     icon: AlertTriangle,
-    title: 'High Nitrogen Stress Detected',
-    description: 'Field A-12 shows signs of high nitrogen stress. Consider reducing fertilizer application.',
+    title: 'High Nitrogen Stress',
+    description: 'Field A-12 shows signs of high nitrogen stress.',
     field: 'Field A-12',
     priority: 'High',
     color: 'text-red-500',
@@ -15,16 +15,16 @@ const alerts = [
     id: 2,
     icon: Droplets,
     title: 'Low Soil Moisture',
-    description: 'Zone 3 in Field B-7 requires immediate irrigation. Moisture levels are critically low.',
+    description: 'Zone 3 in Field B-7 requires immediate irrigation.',
     field: 'Field B-7',
     priority: 'Medium',
     color: 'text-yellow-500',
   },
   {
     id: 3,
-    icon: Wind,
+    icon: Bug,
     title: 'Pest Alert: Aphids',
-    description: 'Conditions are favorable for aphid infestation in the northern fields. Scout and prepare for treatment.',
+    description: 'Favorable conditions for aphid infestation detected.',
     field: 'North Sector',
     priority: 'Medium',
     color: 'text-yellow-500',
@@ -33,21 +33,24 @@ const alerts = [
 
 export function AnomalyAlerts() {
   return (
-    <Card>
+    <Card className="h-full">
       <CardHeader>
         <CardTitle>Anomaly Alerts</CardTitle>
+        <CardDescription>Priority notifications for your fields.</CardDescription>
       </CardHeader>
-      <CardContent className="space-y-4">
+      <CardContent className="space-y-6">
         {alerts.map((alert) => (
           <div key={alert.id} className="flex items-start gap-4">
-            <alert.icon className={`mt-1 h-5 w-5 shrink-0 ${alert.color}`} />
+            <div className={`mt-1 flex h-8 w-8 shrink-0 items-center justify-center rounded-full ${alert.color.replace('text-', 'bg-')}/10`}>
+                <alert.icon className={`h-5 w-5 shrink-0 ${alert.color}`} />
+            </div>
             <div>
               <p className="font-semibold">{alert.title}</p>
               <p className="text-sm text-muted-foreground">{alert.description}</p>
               <div className="mt-1 flex items-center gap-2 text-xs text-muted-foreground">
                 <span>{alert.field}</span>
                 <span className="text-foreground/30">|</span>
-                <span>{alert.priority} Priority</span>
+                <span className={`${alert.priority === 'High' ? 'text-red-500' : 'text-yellow-500'}`}>{alert.priority} Priority</span>
               </div>
             </div>
           </div>

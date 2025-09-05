@@ -12,19 +12,14 @@ import {
   SidebarMenuButton,
 } from '@/components/ui/sidebar';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
-import {
-  BarChart3,
-  FileText,
-  LayoutDashboard,
-  Settings,
-} from 'lucide-react';
+import { BarChart3, FileText, LayoutDashboard, Settings } from 'lucide-react';
 import { Logo } from '@/components/icons';
 
 const menuItems = [
   { href: '/', label: 'Dashboard', icon: LayoutDashboard },
-  { href: '#', label: 'Analytics', icon: BarChart3 },
-  { href: '#', label: 'Reports', icon: FileText },
-  { href: '#', label: 'Settings', icon: Settings },
+  { href: '#analytics', label: 'Analytics', icon: BarChart3 },
+  { href: '#reports', label: 'Reports', icon: FileText },
+  { href: '#settings', label: 'Settings', icon: Settings },
 ];
 
 export function AppSidebar() {
@@ -59,7 +54,7 @@ export function AppSidebar() {
       <SidebarFooter>
         <div className="flex items-center gap-3 p-3">
           <Avatar className="h-8 w-8">
-            <AvatarImage src="https://picsum.photos/50/50" alt="User avatar" data-ai-hint="person face" />
+            <AvatarImage src="https://picsum.photos/50/50" alt="User avatar" data-ai-hint="indian farmer" />
             <AvatarFallback>AG</AvatarFallback>
           </Avatar>
           <div className="overflow-hidden">

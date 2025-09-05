@@ -1,20 +1,19 @@
 import { Header } from '@/components/layout/header';
-import { AppSidebar } from '@/components/layout/sidebar';
-import { SidebarInset } from '@/components/ui/sidebar';
 import { SpectralHealthMap } from '@/components/dashboard/spectral-health-map';
 import { TemporalTrendsChart } from '@/components/dashboard/temporal-trends-chart';
 import { AnomalyAlerts } from '@/components/dashboard/anomaly-alerts';
 import { SoilConditions } from '@/components/dashboard/soil-conditions';
 import { VegetationStressCard } from '@/components/dashboard/vegetation-stress-card';
 import { PestRiskZonesCard } from '@/components/dashboard/pest-risk-zones-card';
+import { Hero } from '@/components/layout/hero';
 
 export default function Home() {
   return (
-    <div className="flex min-h-screen w-full flex-col bg-muted/40">
-      <AppSidebar />
-      <SidebarInset>
-        <Header />
-        <main className="flex-1 p-4 sm:p-6">
+    <div className="flex min-h-dvh w-full flex-col">
+      <Header />
+      <main className="flex-1">
+        <Hero />
+        <div className="container mx-auto px-4 py-8">
           <div className="grid grid-cols-1 gap-6 md:grid-cols-2 xl:grid-cols-4">
             <div className="xl:col-span-3">
               <SpectralHealthMap />
@@ -23,20 +22,20 @@ export default function Home() {
               <AnomalyAlerts />
             </div>
             <div className="md:col-span-2 xl:col-span-2">
-               <TemporalTrendsChart />
+              <TemporalTrendsChart />
             </div>
             <div className="md:col-span-2 xl:col-span-2">
               <SoilConditions />
             </div>
-             <div className="xl:col-span-4">
+            <div className="xl:col-span-4">
               <VegetationStressCard />
             </div>
             <div className="xl:col-span-4">
               <PestRiskZonesCard />
             </div>
           </div>
-        </main>
-      </SidebarInset>
+        </div>
+      </main>
     </div>
   );
 }

@@ -11,47 +11,21 @@ const soilData = {
 
 export function SoilConditions() {
   return (
-    <Card className="h-full">
+    <Card className="h-full glass-effect">
       <CardHeader>
         <CardTitle>Soil Condition Summary</CardTitle>
         <CardDescription>Live sensor data from Field A-12.</CardDescription>
       </CardHeader>
       <CardContent className="grid gap-4">
-        <div>
-          <div className="mb-1 flex justify-between items-baseline">
-            <span className="text-sm font-medium">{soilData.moisture.label}</span>
-            <span className="text-lg font-bold">{soilData.moisture.value}{soilData.moisture.unit}</span>
+        {Object.values(soilData).map((nutrient) => (
+          <div key={nutrient.label}>
+            <div className="mb-1 flex justify-between items-baseline">
+              <span className="text-sm font-medium">{nutrient.label}</span>
+              <span className="text-lg font-bold">{nutrient.value}{nutrient.unit}</span>
+            </div>
+            <Progress value={nutrient.range ? (nutrient.value / nutrient.range[1]) * 100 : nutrient.value} aria-label={`${nutrient.label} at ${nutrient.value}${nutrient.unit || ''}`} />
           </div>
-          <Progress value={soilData.moisture.value} aria-label={`${soilData.moisture.label} at ${soilData.moisture.value}%`} />
-        </div>
-        <div>
-          <div className="mb-1 flex justify-between items-baseline">
-            <span className="text-sm font-medium">{soilData.ph.label}</span>
-            <span className="text-lg font-bold">{soilData.ph.value}</span>
-          </div>
-          <Progress value={(soilData.ph.value / soilData.ph.range[1]) * 100} aria-label={`${soilData.ph.label} at ${soilData.ph.value}`} />
-        </div>
-        <div>
-          <div className="mb-1 flex justify-between items-baseline">
-            <span className="text-sm font-medium">{soilData.nitrogen.label}</span>
-            <span className="text-lg font-bold">{soilData.nitrogen.value}{soilData.nitrogen.unit}</span>
-          </div>
-          <Progress value={soilData.nitrogen.value} aria-label={`${soilData.nitrogen.label} at ${soilData.nitrogen.value}%`} />
-        </div>
-        <div>
-          <div className="mb-1 flex justify-between items-baseline">
-            <span className="text-sm font-medium">{soilData.phosphorus.label}</span>
-            <span className="text-lg font-bold">{soilData.phosphorus.value}{soilData.phosphorus.unit}</span>
-          </div>
-          <Progress value={soilData.phosphorus.value} aria-label={`${soilData.phosphorus.label} at ${soilData.phosphorus.value}%`} />
-        </div>
-        <div>
-          <div className="mb-1 flex justify-between items-baseline">
-            <span className="text-sm font-medium">{soilData.potassium.label}</span>
-            <span className="text-lg font-bold">{soilData.potassium.value}{soilData.potassium.unit}</span>
-          </div>
-          <Progress value={soilData.potassium.value} aria-label={`${soilData.potassium.label} at ${soilData.potassium.value}%`} />
-        </div>
+        ))}
       </CardContent>
     </Card>
   );

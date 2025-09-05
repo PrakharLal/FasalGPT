@@ -1,6 +1,6 @@
 'use client';
 
-import { Bar, BarChart, CartesianGrid, XAxis, YAxis } from 'recharts';
+import { Bar, BarChart, CartesianGrid, XAxis, YAxis, ResponsiveContainer } from 'recharts';
 import {
   Card,
   CardContent,
@@ -27,37 +27,40 @@ const chartData = [
 const chartConfig = {
   ndvi: {
     label: 'NDVI',
-    color: 'hsl(var(--chart-1))',
+    color: 'hsl(var(--primary))',
   },
 } satisfies ChartConfig;
 
 export function TemporalTrendsChart() {
   return (
-    <Card>
+    <Card className="glass-effect">
       <CardHeader>
         <CardTitle>Temporal Trends</CardTitle>
         <CardDescription>NDVI - Past 6 Months</CardDescription>
       </CardHeader>
       <CardContent>
         <ChartContainer config={chartConfig} className="h-[250px] w-full">
-          <BarChart accessibilityLayer data={chartData}>
-            <CartesianGrid vertical={false} />
-            <XAxis
-              dataKey="month"
-              tickLine={false}
-              tickMargin={10}
-              axisLine={false}
-              tickFormatter={(value) => value.slice(0, 3)}
-            />
-            <YAxis
-              tickLine={false}
-              axisLine={false}
-              tickMargin={10}
-              domain={[0.5, 0.9]}
-            />
-            <ChartTooltip content={<ChartTooltipContent />} />
-            <Bar dataKey="ndvi" fill="hsl(var(--chart-1))" radius={4} />
-          </BarChart>
+            <BarChart accessibilityLayer data={chartData}>
+              <CartesianGrid vertical={false} strokeDasharray="3 3" stroke="hsl(var(--border) / 0.5)" />
+              <XAxis
+                dataKey="month"
+                tickLine={false}
+                tickMargin={10}
+                axisLine={false}
+                tickFormatter={(value) => value.slice(0, 3)}
+              />
+              <YAxis
+                tickLine={false}
+                axisLine={false}
+                tickMargin={10}
+                domain={[0.5, 0.9]}
+              />
+              <ChartTooltip
+                cursor={false}
+                content={<ChartTooltipContent indicator="line" />}
+              />
+              <Bar dataKey="ndvi" fill="hsl(var(--primary))" radius={4} />
+            </BarChart>
         </ChartContainer>
       </CardContent>
     </Card>

@@ -1,9 +1,10 @@
 import Image from 'next/image';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle, CardFooter } from '@/components/ui/card';
+import { Badge } from '@/components/ui/badge';
 
 export function SpectralHealthMap() {
   return (
-    <Card>
+    <Card className="glass-effect">
       <CardHeader>
         <CardTitle>Spectral Health Map</CardTitle>
         <CardDescription>Field A-12 - Updated 5 minutes ago</CardDescription>
@@ -20,17 +21,17 @@ export function SpectralHealthMap() {
         </div>
       </CardContent>
       <CardFooter>
-        <div className="flex w-full items-center justify-end gap-x-6 text-sm text-muted-foreground">
+        <div className="flex w-full items-center justify-end gap-x-4 text-sm text-muted-foreground">
           <div className="flex items-center gap-2">
-            <div className="h-3 w-3 rounded-full bg-red-500" />
+            <Badge className="h-4 w-4 border-red-500 bg-red-500/30" />
             <span>Stressed</span>
           </div>
           <div className="flex items-center gap-2">
-            <div className="h-3 w-3 rounded-full bg-yellow-500" />
+            <Badge className="h-4 w-4 border-yellow-500 bg-yellow-500/30" />
             <span>Moderate</span>
           </div>
           <div className="flex items-center gap-2">
-            <div className="h-3 w-3 rounded-full bg-green-500" />
+            <Badge className="h-4 w-4 border-green-500 bg-green-500/30" />
             <span>Healthy</span>
           </div>
         </div>

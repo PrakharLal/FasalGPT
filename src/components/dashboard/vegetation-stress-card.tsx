@@ -94,7 +94,7 @@ export function VegetationStressCard() {
   };
 
   return (
-    <Card>
+    <Card className="glass-effect">
       <CardHeader>
         <CardTitle>Vegetation Stress Prediction</CardTitle>
         <CardDescription>Upload field data to predict vegetation stress and disease risk using AI.</CardDescription>

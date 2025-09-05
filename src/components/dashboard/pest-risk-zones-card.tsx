@@ -82,7 +82,7 @@ export function PestRiskZonesCard() {
   };
 
   return (
-    <Card>
+    <Card className="glass-effect">
       <CardHeader>
         <CardTitle>Pest Risk Zone Identification</CardTitle>
         <CardDescription>Upload field data to identify conditions conducive to pest outbreaks.</CardDescription>

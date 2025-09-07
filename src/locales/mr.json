@@ -5,7 +5,16 @@
     "pricing": "किंमत",
     "contact": "संपर्क",
     "login": "लॉगिन",
-    "getStarted": "सुरुवात करा"
+    "getStarted": "सुरुवात करा",
+    "languages": {
+      "en": "English",
+      "hi": "हिंदी",
+      "bn": "বাংলা",
+      "ta": "தமிழ்",
+      "te": "తెలుగు",
+      "mr": "मराठी",
+      "pa": "ਪੰਜਾਬੀ"
+    }
   },
   "hero": {
     "title": [
@@ -17,6 +26,166 @@
     "cta": {
       "start": "विश्लेषण सुरू करा",
       "learnMore": "अधिक जाणून घ्या"
+    }
+  },
+  "login": {
+    "title": "पुन्हा स्वागत आहे!",
+    "description": "तुमच्या फसलजीपीटी डॅशबोर्डमध्ये प्रवेश करण्यासाठी साइन इन करा.",
+    "emailLabel": "ईमेल",
+    "emailPlaceholder": "farmer@example.com",
+    "passwordLabel": "पासवर्ड",
+    "signInButton": "साइन इन करा",
+    "signingIn": "साइन इन करत आहे",
+    "noAccount": "खाते नाही?",
+    "signUpLink": "साइन अप करा",
+    "toast": {
+      "success": {
+        "title": "लॉगिन यशस्वी",
+        "description": "पुन्हा स्वागत आहे!"
+      },
+      "error": {
+        "title": "लॉगिन अयशस्वी"
+      }
+    }
+  },
+  "signup": {
+    "title": "खाते तयार करा",
+    "description": "फसलजीपीटीमध्ये सामील व्हा आणि तुमच्या शेतीला ऑप्टिमाइझ करण्यास सुरुवात करा.",
+    "emailLabel": "ईमेल",
+    "emailPlaceholder": "farmer@example.com",
+    "passwordLabel": "पासवर्ड",
+    "signUpButton": "साइन अप करा",
+    "creatingAccount": "खाते तयार करत आहे",
+    "haveAccount": "आधीपासूनच खाते आहे?",
+    "signInLink": "साइन इन करा",
+    "toast": {
+      "success": {
+        "title": "खाते तयार झाले",
+        "description": "फसलजीपीटीमध्ये स्वागत आहे!"
+      },
+      "error": {
+        "title": "साइन अप अयशस्वी"
+      }
+    }
+  },
+  "anomalyAlerts": {
+    "title": "विसंगती सूचना",
+    "description": "तुमच्या शेतांसाठी प्राधान्य सूचना.",
+    "alerts": [
+      {
+        "title": "उच्च नायट्रोजन ताण",
+        "description": "शेत A-12 मध्ये उच्च नायट्रोजन ताणाची चिन्हे दिसत आहेत.",
+        "field": "शेत A-12"
+      },
+      {
+        "title": "कमी मातीची आर्द्रता",
+        "description": "शेत B-7 मधील झोन 3 ला त्वरित सिंचनाची आवश्यकता आहे.",
+        "field": "शेत B-7"
+      },
+      {
+        "title": "कीटक सूचना: मावा",
+        "description": "मावा प्रादुर्भावासाठी अनुकूल परिस्थिती आढळली.",
+        "field": "उत्तर क्षेत्र"
+      }
+    ],
+    "priority": {
+      "high": "उच्च",
+      "medium": "मध्यम",
+      "priority": "प्राधान्य"
+    }
+  },
+  "pestRisk": {
+    "title": "कीड धोका क्षेत्र ओळख",
+    "description": "कीटकांच्या प्रादुर्भावासाठी अनुकूल परिस्थिती ओळखण्यासाठी शेताचा डेटा अपलोड करा.",
+    "spectralMapLabel": "स्पेक्ट्रल आरोग्य नकाशा",
+    "soilConditionLabel": "मातीची स्थिती सारांश",
+    "soilConditionPlaceholder": "उदा., चिकणमाती, पीएच 6.5, चांगला निचरा...",
+    "environmentalDataLabel": "पर्यावरण सेन्सर डेटा",
+    "environmentalDataPlaceholder": "उदा., तापमान: 25C, आर्द्रता: 80%...",
+    "historicalDataLabel": "ऐतिहासिक कीड डेटा",
+    "historicalDataPlaceholder": "उदा., पूर्वीचे प्रादुर्भाव, कीटकांचे प्रकार...",
+    "analyzingButton": "विश्लेषण करत आहे",
+    "identifyButton": "धोका क्षेत्र ओळखा",
+    "confidence": "आत्मविश्वास",
+    "analysisComplete": "एआय विश्लेषण पूर्ण",
+    "riskZonesIdentified": "ओळखलेली धोका क्षेत्रे",
+    "toast": {
+      "error": {
+        "title": "कीड धोका ओळखण्यात त्रुटी"
+      },
+      "fileError": {
+        "title": "फाइल वाचण्यात त्रुटी",
+        "description": "अपलोड केलेली फाइल वाचताना समस्या आली."
+      }
+    }
+  },
+  "soilConditions": {
+    "title": "मातीची स्थिती सारांश",
+    "description": "शेत A-12 मधून थेट सेन्सर डेटा.",
+    "nutrients": {
+      "moisture": "आर्द्रता",
+      "ph": "पीएच पातळी",
+      "nitrogen": "नायट्रोजन (N)",
+      "phosphorus": "फॉस्फरस (P)",
+      "potassium": "पोटॅशियम (K)"
+    }
+  },
+  "spectralHealthMap": {
+    "title": "स्पेक्ट्रल आरोग्य नकाशा",
+    "description": "शेत A-12 - 5 मिनिटांपूर्वी अद्यतनित केले",
+    "legend": {
+      "stressed": "तणावग्रस्त",
+      "moderate": "मध्यम",
+      "healthy": "निरोगी"
+    }
+  },
+  "temporalTrends": {
+    "title": "कालिक ट्रेंड",
+    "description": "एनडीव्हीआय - मागील 6 महिने"
+  },
+  "vegetationStress": {
+    "title": "वनस्पती ताण भविष्यवाणी",
+    "description": "वनस्पती ताण आणि रोग धोका भाकीत करण्यासाठी शेताचा डेटा अपलोड करा.",
+    "fieldIdLabel": "शेत आयडी",
+    "fieldIdPlaceholder": "उदा., A-12",
+    "spectralImageLabel": "स्पेक्ट्रल प्रतिमा",
+    "environmentalDataLabel": "पर्यावरण डेटा",
+    "environmentalDataPlaceholder": "उदा., मातीची आर्द्रता, तापमान...",
+    "historicalDataLabel": "ऐतिहासिक डेटा",
+    "historicalDataPlaceholder": "उदा., मागील उत्पन्न, माती परीक्षण परिणाम...",
+    "predictingButton": "भविष्यवाणी करत आहे",
+    "predictButton": "ताण भाकीत करा",
+    "stressLevel": "ताण पातळी",
+    "diseaseRisk": "रोग धोका",
+    "evidenceSummary": "पुरावा सारांश",
+    "recommendations": "शिफारसी",
+    "toast": {
+      "error": {
+        "title": "ताण भाकीत करण्यात त्रुटी"
+      },
+      "fileError": {
+        "title": "फाइल वाचण्यात त्रुटी",
+        "description": "अपलोड केलेली फाइल वाचताना समस्या आली."
+      }
+    }
+  },
+  "months": {
+    "january": "जानेवारी",
+    "february": "फेब्रुवारी",
+    "march": "मार्च",
+    "april": "एप्रिल",
+    "may": "मे",
+    "june": "जून"
+  },
+  "footer": {
+    "rights": "सर्व हक्क राखीव."
+  },
+  "page": {
+    "pricing": {
+      "title": "किंमत लवकरच येत आहे"
+    },
+    "contact": {
+      "title": "आमच्याशी संपर्क साधा विभाग लवकरच येत आहे"
     }
   }
 }

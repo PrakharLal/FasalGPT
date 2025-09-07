@@ -1,3 +1,4 @@
+
 'use client';
 
 import { Bar, BarChart, CartesianGrid, XAxis, YAxis, ResponsiveContainer } from 'recharts';
@@ -14,14 +15,15 @@ import {
   ChartTooltipContent,
   ChartConfig,
 } from '@/components/ui/chart';
+import { useTranslation } from '@/hooks/use-translation';
 
-const chartData = [
-  { month: 'January', ndvi: 0.62 },
-  { month: 'February', ndvi: 0.65 },
-  { month: 'March', ndvi: 0.70 },
-  { month: 'April', ndvi: 0.78 },
-  { month: 'May', ndvi: 0.82 },
-  { month: 'June', ndvi: 0.85 },
+const chartDataKeys = [
+  { monthKey: 'months.january', ndvi: 0.62 },
+  { monthKey: 'months.february', ndvi: 0.65 },
+  { monthKey: 'months.march', ndvi: 0.70 },
+  { monthKey: 'months.april', ndvi: 0.78 },
+  { monthKey: 'months.may', ndvi: 0.82 },
+  { monthKey: 'months.june', ndvi: 0.85 },
 ];
 
 const chartConfig = {
@@ -32,11 +34,13 @@ const chartConfig = {
 } satisfies ChartConfig;
 
 export function TemporalTrendsChart() {
+    const { t } = useTranslation();
+    const chartData = chartDataKeys.map(item => ({...item, month: t(item.monthKey)}));
   return (
     <Card className="glass-effect">
       <CardHeader>
-        <CardTitle>Temporal Trends</CardTitle>
-        <CardDescription>NDVI - Past 6 Months</CardDescription>
+        <CardTitle>{t('temporalTrends.title')}</CardTitle>
+        <CardDescription>{t('temporalTrends.description')}</CardDescription>
       </CardHeader>
       <CardContent>
         <ChartContainer config={chartConfig} className="h-[250px] w-full">

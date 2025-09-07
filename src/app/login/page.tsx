@@ -14,6 +14,7 @@ import { Input } from '@/components/ui/input';
 import { useToast } from '@/hooks/use-toast';
 import { Loader2 } from 'lucide-react';
 import Link from 'next/link';
+import { useTranslation } from '@/hooks/use-translation';
 
 const FormSchema = z.object({
   email: z.string().email('Please enter a valid email address.'),
@@ -27,6 +28,7 @@ export default function LoginPage() {
   const { signIn } = useAuth();
   const router = useRouter();
   const { toast } = useToast();
+  const { t } = useTranslation();
 
   const form = useForm<FormValues>({
     resolver: zodResolver(FormSchema),
@@ -41,15 +43,15 @@ export default function LoginPage() {
     try {
       await signIn(data.email, data.password);
       toast({
-        title: 'Login Successful',
-        description: "Welcome back!",
+        title: t('login.toast.success.title'),
+        description: t('login.toast.success.description'),
       });
       router.push('/');
     } catch (error) {
       console.error(error);
       toast({
         variant: 'destructive',
-        title: 'Login Failed',
+        title: t('login.toast.error.title'),
         description: error instanceof Error ? error.message : "An unexpected error occurred.",
       });
     } finally {
@@ -61,8 +63,8 @@ export default function LoginPage() {
     <div className="flex min-h-[calc(100vh-8rem)] items-center justify-center p-4">
       <Card className="w-full max-w-sm glass-effect">
         <CardHeader>
-          <CardTitle>Welcome Back!</CardTitle>
-          <CardDescription>Sign in to access your FasalGPT dashboard.</CardDescription>
+          <CardTitle>{t('login.title')}</CardTitle>
+          <CardDescription>{t('login.description')}</CardDescription>
         </CardHeader>
         <Form {...form}>
           <form onSubmit={form.handleSubmit(onSubmit)}>
@@ -72,9 +74,9 @@ export default function LoginPage() {
                 name="email"
                 render={({ field }) => (
                   <FormItem>
-                    <FormLabel>Email</FormLabel>
+                    <FormLabel>{t('login.emailLabel')}</FormLabel>
                     <FormControl>
-                      <Input type="email" placeholder="farmer@example.com" {...field} />
+                      <Input type="email" placeholder={t('login.emailPlaceholder')} {...field} />
                     </FormControl>
                     <FormMessage />
                   </FormItem>
@@ -85,7 +87,7 @@ export default function LoginPage() {
                 name="password"
                 render={({ field }) => (
                   <FormItem>
-                    <FormLabel>Password</FormLabel>
+                    <FormLabel>{t('login.passwordLabel')}</FormLabel>
                     <FormControl>
                       <Input type="password" placeholder="••••••••" {...field} />
                     </FormControl>
@@ -99,16 +101,16 @@ export default function LoginPage() {
                 {loading ? (
                   <>
                     <Loader2 className="mr-2 h-4 w-4 animate-spin" />
-                    Signing In...
+                    {t('login.signingIn')}...
                   </>
                 ) : (
-                  'Sign In'
+                  t('login.signInButton')
                 )}
               </Button>
                <p className="text-xs text-center text-muted-foreground">
-                Don&apos;t have an account?{' '}
+                {t('login.noAccount')}{' '}
                 <Link href="/signup" className="text-primary hover:underline">
-                    Sign Up
+                    {t('login.signUpLink')}
                 </Link>
                 </p>
             </CardFooter>

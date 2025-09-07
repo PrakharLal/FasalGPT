@@ -5,7 +5,16 @@
     "pricing": "ਕੀਮਤ",
     "contact": "ਸੰਪਰਕ",
     "login": "ਲੌਗਇਨ",
-    "getStarted": "ਸ਼ੁਰੂ ਕਰੋ"
+    "getStarted": "ਸ਼ੁਰੂ ਕਰੋ",
+    "languages": {
+      "en": "English",
+      "hi": "हिंदी",
+      "bn": "বাংলা",
+      "ta": "தமிழ்",
+      "te": "తెలుగు",
+      "mr": "मराठी",
+      "pa": "ਪੰਜਾਬੀ"
+    }
   },
   "hero": {
     "title": [
@@ -17,6 +26,166 @@
     "cta": {
       "start": "ਵਿਸ਼ਲੇਸ਼ਣ ਸ਼ੁਰੂ ਕਰੋ",
       "learnMore": "ਹੋਰ ਜਾਣੋ"
+    }
+  },
+  "login": {
+    "title": "ਜੀ ਆਇਆਂ ਨੂੰ!",
+    "description": "ਆਪਣੇ ਫਸਲਜੀਪੀਟੀ ਡੈਸ਼ਬੋਰਡ ਤੱਕ ਪਹੁੰਚ ਕਰਨ ਲਈ ਸਾਈਨ ਇਨ ਕਰੋ।",
+    "emailLabel": "ਈਮੇਲ",
+    "emailPlaceholder": "farmer@example.com",
+    "passwordLabel": "ਪਾਸਵਰਡ",
+    "signInButton": "ਸਾਈਨ ਇਨ ਕਰੋ",
+    "signingIn": "ਸਾਈਨ ਇਨ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ",
+    "noAccount": "ਕੀ ਤੁਹਾਡਾ ਖਾਤਾ ਨਹੀਂ ਹੈ?",
+    "signUpLink": "ਸਾਈਨ ਅਪ ਕਰੋ",
+    "toast": {
+      "success": {
+        "title": "ਲੌਗਇਨ ਸਫਲ",
+        "description": "ਜੀ ਆਇਆਂ ਨੂੰ!"
+      },
+      "error": {
+        "title": "ਲੌਗਇਨ ਅਸਫਲ"
+      }
+    }
+  },
+  "signup": {
+    "title": "ਇੱਕ ਖਾता ਬਣਾਓ",
+    "description": "ਫਸਲਜੀਪੀਟੀ ਵਿੱਚ ਸ਼ਾਮਲ ਹੋਵੋ ਅਤੇ ਆਪਣੇ ਖੇਤ ਨੂੰ ਅਨੁਕੂਲ ਬਣਾਉਣਾ ਸ਼ੁਰੂ ਕਰੋ।",
+    "emailLabel": "ਈਮੇਲ",
+    "emailPlaceholder": "farmer@example.com",
+    "passwordLabel": "ਪਾਸਵਰਡ",
+    "signUpButton": "ਸਾਈਨ ਅਪ ਕਰੋ",
+    "creatingAccount": "ਖਾਤਾ ਬਣਾਇਆ ਜਾ ਰਿਹਾ ਹੈ",
+    "haveAccount": "ਪਹਿਲਾਂ ਤੋਂ ਹੀ ਇੱਕ ਖਾਤਾ ਹੈ?",
+    "signInLink": "ਸਾਈਨ ਇਨ ਕਰੋ",
+    "toast": {
+      "success": {
+        "title": "ਖਾਤਾ ਬਣਾਇਆ ਗਿਆ",
+        "description": "ਫਸਲਜੀਪੀਟੀ ਵਿੱਚ ਤੁਹਾਡਾ ਸੁਆਗਤ ਹੈ!"
+      },
+      "error": {
+        "title": "ਸਾਈਨ ਅਪ ਅਸਫਲ"
+      }
+    }
+  },
+  "anomalyAlerts": {
+    "title": "ਅਸੰਗਤੀ ਚੇਤਾਵਨੀਆਂ",
+    "description": "ਤੁਹਾਡੇ ਖੇਤਾਂ ਲਈ ਤਰਜੀਹੀ ਸੂਚਨਾਵਾਂ।",
+    "alerts": [
+      {
+        "title": "ਉੱਚ ਨਾਈਟ੍ਰੋਜਨ ਤਣਾਅ",
+        "description": "ਖੇਤ A-12 ਉੱਚ ਨਾਈਟ੍ਰੋਜਨ ਤਣਾਅ ਦੇ ਸੰਕੇਤ ਦਿਖਾਉਂਦਾ ਹੈ।",
+        "field": "ਖੇਤ A-12"
+      },
+      {
+        "title": "ਘੱਟ ਮਿੱਟੀ ਦੀ ਨਮੀ",
+        "description": "ਖੇਤ B-7 ਦੇ ਜ਼ੋਨ 3 ਨੂੰ ਤੁਰੰਤ ਸਿੰਚਾਈ ਦੀ ਲੋੜ ਹੈ।",
+        "field": "ਖੇਤ B-7"
+      },
+      {
+        "title": "ਕੀਟ ਚੇਤਾਵਨੀ: ਐਫੀਡਜ਼",
+        "description": "ਐਫੀਡ ਦੇ ਹਮਲੇ ਲਈ ਅਨੁਕੂਲ ਹਾਲਾਤਾਂ ਦਾ ਪਤਾ ਲੱਗਿਆ।",
+        "field": "ਉੱਤਰੀ ਸੈਕਟਰ"
+      }
+    ],
+    "priority": {
+      "high": "ਉੱਚ",
+      "medium": "ਮੱਧਮ",
+      "priority": "ਤਰਜੀਹ"
+    }
+  },
+  "pestRisk": {
+    "title": "ਕੀੜੇ ਦੇ ਜੋਖਮ ਵਾਲੇ ਖੇਤਰ ਦੀ ਪਛਾਣ",
+    "description": "ਕੀੜਿਆਂ ਦੇ ਪ੍ਰਕੋप ਲਈ ਅਨੁਕੂਲ ਹਾਲਤਾਂ ਦੀ ਪਛਾਣ ਕਰਨ ਲਈ ਖੇਤ ਦਾ ਡੇਟਾ ਅਪਲੋਡ ਕਰੋ।",
+    "spectralMapLabel": "ਸਪੈਕਟ੍ਰਲ ਹੈਲਥ ਮੈਪ",
+    "soilConditionLabel": "ਮਿੱਟੀ ਦੀ ਸਥਿਤੀ ਦਾ ਸਾਰ",
+    "soilConditionPlaceholder": "ਜਿਵੇਂ, ਦੋਮਟ ਮਿੱਟੀ, pH 6.5, ਚੰਗੀ ਨਿਕਾਸੀ...",
+    "environmentalDataLabel": "ਵਾਤਾਵਰਣ ਸੈਂਸਰ ਡੇਟਾ",
+    "environmentalDataPlaceholder": "ਜਿਵੇਂ, ਤਾਪਮਾਨ: 25C, ਨਮੀ: 80%...",
+    "historicalDataLabel": "ਇਤਿਹਾਸਕ ਕੀਟ ਡੇਟਾ",
+    "historicalDataPlaceholder": "ਜਿਵੇਂ, ਪਿਛਲੇ ਪ੍ਰਕੋप, ਕੀੜਿਆਂ ਦੀਆਂ ਕਿਸਮਾਂ...",
+    "analyzingButton": "ਵਿਸ਼ਲੇਸ਼ण ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ",
+    "identifyButton": "ਜੋਖਮ ਵਾਲੇ ਖੇਤਰਾਂ ਦੀ ਪਛਾਣ ਕਰੋ",
+    "confidence": "ਆਤਮ ਵਿਸ਼ਵਾਸ",
+    "analysisComplete": "ਏਆਈ ਵਿਸ਼ਲੇਸ਼ਣ ਪੂਰਾ ਹੋਇਆ",
+    "riskZonesIdentified": "ਜੋਖਮ ਵਾਲੇ ਖੇਤਰਾਂ ਦੀ ਪਛਾਣ ਕੀਤੀ ਗਈ",
+    "toast": {
+      "error": {
+        "title": "ਕੀੜੇ ਦੇ ਜੋਖਮ ਦੀ ਪਛਾਣ ਕਰਨ ਵਿੱਚ ਗਲਤੀ"
+      },
+      "fileError": {
+        "title": "ਫਾਈਲ ਪੜ੍ਹਨ ਵਿੱਚ ਗਲਤੀ",
+        "description": "ਅਪਲੋਡ ਕੀਤੀ ਫਾਈਲ ਨੂੰ ਪੜ੍ਹਨ ਵਿੱਚ ਕੋਈ ਸਮੱਸਿਆ ਸੀ।"
+      }
+    }
+  },
+  "soilConditions": {
+    "title": "ਮਿੱਟੀ ਦੀ ਸਥਿਤੀ ਦਾ ਸਾਰ",
+    "description": "ਖੇਤ A-12 ਤੋਂ ਲਾਈਵ ਸੈਂसर ਡੇਟਾ।",
+    "nutrients": {
+      "moisture": "ਨਮੀ",
+      "ph": "pH ਪੱਧਰ",
+      "nitrogen": "ਨਾਈਟ੍ਰੋਜਨ (N)",
+      "phosphorus": "ਫਾਸਫੋਰਸ (P)",
+      "potassium": "ਪੋਟਾਸ਼ੀਅਮ (K)"
+    }
+  },
+  "spectralHealthMap": {
+    "title": "ਸਪੈਕਟ੍ਰਲ ਹੈਲਥ ਮੈਪ",
+    "description": "ਖੇਤ A-12 - 5 ਮਿੰਟ ਪਹਿਲਾਂ ਅੱਪਡੇਟ ਕੀਤਾ ਗਿਆ",
+    "legend": {
+      "stressed": "ਤਣਾਅ",
+      "moderate": "ਮੱਧਮ",
+      "healthy": "ਸਿਹਤਮੰਦ"
+    }
+  },
+  "temporalTrends": {
+    "title": "ਅਸਥਾਈ ਰੁਝਾਨ",
+    "description": "NDVI - ਪਿਛਲੇ 6 ਮਹੀਨੇ"
+  },
+  "vegetationStress": {
+    "title": "ਬਨਸਪਤੀ ਤਣਾਅ ਦੀ ਭਵਿੱਖਬਾਣੀ",
+    "description": "ਬਨਸਪਤੀ ਤਣਾਅ ਅਤੇ ਬਿਮारी ਦੇ ਜੋਖਮ ਦੀ ਭਵਿੱਖਬਾਣੀ ਕਰਨ ਲਈ ਖੇਤ ਦਾ ਡੇਟਾ ਅਪਲੋਡ ਕਰੋ।",
+    "fieldIdLabel": "ਖੇਤ ਆਈਡੀ",
+    "fieldIdPlaceholder": "ਜਿਵੇਂ, A-12",
+    "spectralImageLabel": "ਸਪੈਕਟ੍ਰਲ ਚਿੱਤਰ",
+    "environmentalDataLabel": "ਵਾਤਾਵਰਣ ਡੇਟਾ",
+    "environmentalDataPlaceholder": "ਜਿਵੇਂ, ਮਿੱਟੀ ਦੀ ਨਮੀ, ਤਾਪਮਾਨ...",
+    "historicalDataLabel": "ਇਤਿਹਾਸਕ ਡੇਟਾ",
+    "historicalDataPlaceholder": "ਜਿਵੇਂ, ਪਿਛਲੇ ਝਾੜ, ਮਿੱਟੀ ਪਰਖ ਦੇ ਨਤੀਜੇ...",
+    "predictingButton": "ਭਵਿੱਖਬਾਣੀ ਕੀਤੀ ਜਾ ਰਹੀ ਹੈ",
+    "predictButton": "ਤਣਾਅ ਦੀ ਭਵਿੱਖਬਾਣੀ ਕਰੋ",
+    "stressLevel": "ਤਣਾਅ ਪੱਧਰ",
+    "diseaseRisk": "ਬਿਮारी ਦਾ ਜੋਖਮ",
+    "evidenceSummary": "ਸਬੂਤ ਸਾਰ",
+    "recommendations": "ਸਿਫਾਰਸ਼ਾਂ",
+    "toast": {
+      "error": {
+        "title": "ਤਣਾਅ ਦੀ ਭਵਿੱਖਬਾਣੀ ਕਰਨ ਵਿੱਚ ਗਲਤੀ"
+      },
+      "fileError": {
+        "title": "ਫਾਈਲ ਪੜ੍ਹਨ ਵਿੱਚ ਗਲਤੀ",
+        "description": "ਅਪਲੋਡ ਕੀਤੀ ਫਾਈਲ ਨੂੰ ਪੜ੍ਹਨ ਵਿੱਚ ਕੋਈ ਸਮੱਸਿਆ ਸੀ।"
+      }
+    }
+  },
+  "months": {
+    "january": "ਜਨਵਰੀ",
+    "february": "ਫਰਵਰੀ",
+    "march": "ਮਾਰਚ",
+    "april": "ਅਪ੍ਰੈਲ",
+    "may": "ਮਈ",
+    "june": "ਜੂਨ"
+  },
+  "footer": {
+    "rights": "ਸਾਰੇ ਹੱਕ ਰਾਖਵੇਂ ਹਨ।"
+  },
+  "page": {
+    "pricing": {
+      "title": "ਕੀਮਤ ਜਲਦੀ ਆ ਰਹੀ ਹੈ"
+    },
+    "contact": {
+      "title": "ਸਾਡੇ ਨਾਲ ਸੰਪਰਕ ਕਰੋ ਸੈਕਸ਼ਨ ਜਲਦੀ ਆ ਰਿਹਾ ਹੈ"
     }
   }
 }

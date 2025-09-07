@@ -5,7 +5,16 @@
     "pricing": "விலை",
     "contact": "தொடர்பு",
     "login": "உள்நுழை",
-    "getStarted": "தொடங்கவும்"
+    "getStarted": "தொடங்கவும்",
+    "languages": {
+      "en": "English",
+      "hi": "हिंदी",
+      "bn": "বাংলা",
+      "ta": "தமிழ்",
+      "te": "తెలుగు",
+      "mr": "मराठी",
+      "pa": "ਪੰਜਾਬੀ"
+    }
   },
   "hero": {
     "title": [
@@ -17,6 +26,166 @@
     "cta": {
       "start": "பகுப்பாய்வைத் தொடங்குங்கள்",
       "learnMore": "மேலும் அறிக"
+    }
+  },
+  "login": {
+    "title": "மீண்டும் வருக!",
+    "description": "உங்கள் ஃபசல்ஜிபிடி டாஷ்போர்டை அணுக உள்நுழைக.",
+    "emailLabel": "மின்னஞ்சல்",
+    "emailPlaceholder": "farmer@example.com",
+    "passwordLabel": "கடவுச்சொல்",
+    "signInButton": "உள்நுழை",
+    "signingIn": "உள்நுழைகிறது",
+    "noAccount": "கணக்கு இல்லையா?",
+    "signUpLink": "பதிவு செய்க",
+    "toast": {
+      "success": {
+        "title": "உள்நுழைவு வெற்றி",
+        "description": "மீண்டும் வருக!"
+      },
+      "error": {
+        "title": "உள்நுழைவு தோல்வியடைந்தது"
+      }
+    }
+  },
+  "signup": {
+    "title": "ஒரு கணக்கை உருவாக்கவும்",
+    "description": "ஃபசல்ஜிபிடியில் சேர்ந்து உங்கள் பண்ணையை மேம்படுத்தத் தொடங்குங்கள்.",
+    "emailLabel": "மின்னஞ்சல்",
+    "emailPlaceholder": "farmer@example.com",
+    "passwordLabel": "கடவுச்சொல்",
+    "signUpButton": "பதிவு செய்க",
+    "creatingAccount": "கணக்கை உருவாக்குகிறது",
+    "haveAccount": "ஏற்கனவே கணக்கு உள்ளதா?",
+    "signInLink": "உள்நுழை",
+    "toast": {
+      "success": {
+        "title": "கணக்கு உருவாக்கப்பட்டது",
+        "description": "ஃபசல்ஜிபிடிக்கு வரவேற்கிறோம்!"
+      },
+      "error": {
+        "title": "பதிவு தோல்வியடைந்தது"
+      }
+    }
+  },
+  "anomalyAlerts": {
+    "title": "முறைபிறழ்வு எச்சரிக்கைகள்",
+    "description": "உங்கள் வயல்களுக்கான முன்னுரிமை அறிவிப்புகள்.",
+    "alerts": [
+      {
+        "title": "அதிக நைட்ரஜன் அழுத்தம்",
+        "description": "வயல் A-12 அதிக நைட்ரஜன் அழுத்தத்தின் அறிகுறிகளைக் காட்டுகிறது.",
+        "field": "வயல் A-12"
+      },
+      {
+        "title": "குறைந்த மண் ஈரம்",
+        "description": "வயல் B-7 இல் மண்டலம் 3 க்கு உடனடி நீர்ப்பாசனம் தேவை.",
+        "field": "வயல் B-7"
+      },
+      {
+        "title": "பூச்சி எச்சரிக்கை: அசுவினி",
+        "description": "அசுவினி தொற்றுநோய்க்கு சாதகமான நிலைமைகள் கண்டறியப்பட்டன.",
+        "field": "வடக்கு क्षेत्रம்"
+      }
+    ],
+    "priority": {
+      "high": "உயர்",
+      "medium": "நடுத்தர",
+      "priority": "முன்னுரிமை"
+    }
+  },
+  "pestRisk": {
+    "title": "பூச்சி இடர் மண்டல அடையாளம்",
+    "description": "பூச்சி வெடிப்புகளுக்கு உகந்த நிலைமைகளை அடையாளம் காண புலத் தரவைப் பதிவேற்றவும்.",
+    "spectralMapLabel": " phổ சுகாதார வரைபடம்",
+    "soilConditionLabel": "மண் நிலை சுருக்கம்",
+    "soilConditionPlaceholder": "எ.கா., களிமண் மண், pH 6.5, நல்ல வடிகால்...",
+    "environmentalDataLabel": "சுற்றுச்சூழல் சென்சார் தரவு",
+    "environmentalDataPlaceholder": "எ.கா., வெப்பநிலை: 25C, ஈரப்பதம்: 80%...",
+    "historicalDataLabel": "வரலாற்று பூச்சி தரவு",
+    "historicalDataPlaceholder": "எ.கா., முந்தைய வெடிப்புகள், பூச்சிகளின் வகைகள்...",
+    "analyzingButton": "பகுப்பாய்வு செய்கிறது",
+    "identifyButton": "இடர் மண்டலங்களை அடையாளம் காணவும்",
+    "confidence": "நம்பிக்கை",
+    "analysisComplete": "AI பகுப்பாய்வு முடிந்தது",
+    "riskZonesIdentified": "அடையாளம் காணப்பட்ட இடர் மண்டலங்கள்",
+    "toast": {
+      "error": {
+        "title": "பூச்சி ஆபத்தை அடையாளம் காண்பதில் பிழை"
+      },
+      "fileError": {
+        "title": "கோப்பைப் படிப்பதில் பிழை",
+        "description": "பதிவேற்றிய கோப்பைப் படிப்பதில் சிக்கல் ஏற்பட்டது."
+      }
+    }
+  },
+  "soilConditions": {
+    "title": "மண் நிலை சுருக்கம்",
+    "description": "வயல் A-12 இலிருந்து நேரடி சென்சார் தரவு.",
+    "nutrients": {
+      "moisture": "ஈரப்பதம்",
+      "ph": "pH நிலை",
+      "nitrogen": "நைட்ரஜன் (N)",
+      "phosphorus": "பாஸ்பரஸ் (P)",
+      "potassium": "பொட்டாசியம் (K)"
+    }
+  },
+  "spectralHealthMap": {
+    "title": " phổ சுகாதார வரைபடம்",
+    "description": "வயல் A-12 - 5 நிமிடங்களுக்கு முன்பு புதுப்பிக்கப்பட்டது",
+    "legend": {
+      "stressed": "மன அழுத்தம்",
+      "moderate": "மிதமான",
+      "healthy": "ஆரோக்கியமான"
+    }
+  },
+  "temporalTrends": {
+    "title": "தற்காலிக போக்குகள்",
+    "description": "NDVI - கடந்த 6 மாதங்கள்"
+  },
+  "vegetationStress": {
+    "title": "தாவர ಒತ್ತಡ முன்கணிப்பு",
+    "description": "தாவர அழுத்தம் மற்றும் நோய் அபாயத்தை கணிக்க புலத் தரவைப் பதிவேற்றவும்.",
+    "fieldIdLabel": "புல ஐடி",
+    "fieldIdPlaceholder": "எ.கா., A-12",
+    "spectralImageLabel": " phổ ചിത്രം",
+    "environmentalDataLabel": "சுற்றுச்சூழல் தரவு",
+    "environmentalDataPlaceholder": "எ.கா., மண் ஈரம், வெப்பநிலை...",
+    "historicalDataLabel": "வரலாற்று தரவு",
+    "historicalDataPlaceholder": "எ.கா., கடந்தகால விளைச்சல், மண் பரிசோதனை முடிவுகள்...",
+    "predictingButton": "கணிக்கிறது",
+    "predictButton": "அழுத்தத்தை கணிக்கவும்",
+    "stressLevel": "அழுத்த நிலை",
+    "diseaseRisk": "நோய் ஆபத்து",
+    "evidenceSummary": "ஆதார சுருக்கம்",
+    "recommendations": "பரிந்துரைகள்",
+    "toast": {
+      "error": {
+        "title": "அழுத்தத்தை கணிப்பதில் பிழை"
+      },
+      "fileError": {
+        "title": "கோப்பைப் படிப்பதில் பிழை",
+        "description": "பதிவேற்றிய கோப்பைப் படிப்பதில் சிக்கல் ஏற்பட்டது."
+      }
+    }
+  },
+  "months": {
+    "january": "ஜனவரி",
+    "february": "பிப்ரவரி",
+    "march": "மார்ச்",
+    "april": "ஏப்ரல்",
+    "may": "மே",
+    "june": "ஜூன்"
+  },
+  "footer": {
+    "rights": "அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை."
+  },
+  "page": {
+    "pricing": {
+      "title": "விலை நிர்ணயம் விரைவில்"
+    },
+    "contact": {
+      "title": "எங்களைத் தொடர்பு கொள்ளவும் பிரிவு விரைவில்"
     }
   }
 }

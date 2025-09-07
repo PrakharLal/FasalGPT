@@ -1,3 +1,6 @@
+
+"use client";
+
 import { Header } from '@/components/layout/header';
 import { SpectralHealthMap } from '@/components/dashboard/spectral-health-map';
 import { TemporalTrendsChart } from '@/components/dashboard/temporal-trends-chart';
@@ -6,8 +9,10 @@ import { SoilConditions } from '@/components/dashboard/soil-conditions';
 import { VegetationStressCard } from '@/components/dashboard/vegetation-stress-card';
 import { PestRiskZonesCard } from '@/components/dashboard/pest-risk-zones-card';
 import { Hero } from '@/components/layout/hero';
+import { useTranslation } from '@/hooks/use-translation';
 
 export default function Home() {
+    const { t } = useTranslation();
   return (
     <div className="flex min-h-dvh w-full flex-col">
       <Header />
@@ -36,10 +41,10 @@ export default function Home() {
           </div>
         </div>
         <div id="pricing" className="min-h-[50vh] flex items-center justify-center">
-          <h2 className="text-3xl font-bold">Pricing coming soon</h2>
+          <h2 className="text-3xl font-bold">{t('page.pricing.title')}</h2>
         </div>
         <div id="contact" className="min-h-[50vh] flex items-center justify-center">
-           <h2 className="text-3xl font-bold">Contact us section coming soon</h2>
+           <h2 className="text-3xl font-bold">{t('page.contact.title')}</h2>
         </div>
       </main>
     </div>

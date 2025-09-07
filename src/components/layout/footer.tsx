@@ -1,8 +1,11 @@
+
 import Link from "next/link";
 import { Logo } from "@/components/icons";
 import { Github, Twitter } from "lucide-react";
+import { useTranslation } from "@/hooks/use-translation";
 
 export function Footer() {
+    const { t } = useTranslation();
   return (
     <footer className="border-t py-6 md:py-8">
       <div className="container mx-auto px-4">
@@ -12,7 +15,7 @@ export function Footer() {
             <span className="font-bold">FasalGPT</span>
           </div>
           <p className="text-center text-sm text-muted-foreground md:text-left">
-            © {new Date().getFullYear()} FasalGPT. All rights reserved.
+            © {new Date().getFullYear()} FasalGPT. {t('footer.rights')}
           </p>
           <div className="flex items-center gap-4">
             <Link href="#" className="text-muted-foreground hover:text-foreground">

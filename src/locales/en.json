@@ -5,7 +5,16 @@
     "pricing": "Pricing",
     "contact": "Contact",
     "login": "Login",
-    "getStarted": "Get Started"
+    "getStarted": "Get Started",
+    "languages": {
+      "en": "English",
+      "hi": "हिंदी",
+      "bn": "বাংলা",
+      "ta": "தமிழ்",
+      "te": "తెలుగు",
+      "mr": "मराठी",
+      "pa": "ਪੰਜਾਬੀ"
+    }
   },
   "hero": {
     "title": [
@@ -17,6 +26,166 @@
     "cta": {
       "start": "Start Analysis",
       "learnMore": "Learn More"
+    }
+  },
+  "login": {
+    "title": "Welcome Back!",
+    "description": "Sign in to access your FasalGPT dashboard.",
+    "emailLabel": "Email",
+    "emailPlaceholder": "farmer@example.com",
+    "passwordLabel": "Password",
+    "signInButton": "Sign In",
+    "signingIn": "Signing In",
+    "noAccount": "Don't have an account?",
+    "signUpLink": "Sign Up",
+    "toast": {
+      "success": {
+        "title": "Login Successful",
+        "description": "Welcome back!"
+      },
+      "error": {
+        "title": "Login Failed"
+      }
+    }
+  },
+  "signup": {
+    "title": "Create an Account",
+    "description": "Join FasalGPT and start optimizing your farm.",
+    "emailLabel": "Email",
+    "emailPlaceholder": "farmer@example.com",
+    "passwordLabel": "Password",
+    "signUpButton": "Sign Up",
+    "creatingAccount": "Creating Account",
+    "haveAccount": "Already have an account?",
+    "signInLink": "Sign In",
+    "toast": {
+      "success": {
+        "title": "Account Created",
+        "description": "Welcome to FasalGPT!"
+      },
+      "error": {
+        "title": "Sign Up Failed"
+      }
+    }
+  },
+  "anomalyAlerts": {
+    "title": "Anomaly Alerts",
+    "description": "Priority notifications for your fields.",
+    "alerts": [
+      {
+        "title": "High Nitrogen Stress",
+        "description": "Field A-12 shows signs of high nitrogen stress.",
+        "field": "Field A-12"
+      },
+      {
+        "title": "Low Soil Moisture",
+        "description": "Zone 3 in Field B-7 requires immediate irrigation.",
+        "field": "Field B-7"
+      },
+      {
+        "title": "Pest Alert: Aphids",
+        "description": "Favorable conditions for aphid infestation detected.",
+        "field": "North Sector"
+      }
+    ],
+    "priority": {
+      "high": "High",
+      "medium": "Medium",
+      "priority": "Priority"
+    }
+  },
+  "pestRisk": {
+    "title": "Pest Risk Zone Identification",
+    "description": "Upload field data to identify conditions conducive to pest outbreaks.",
+    "spectralMapLabel": "Spectral Health Map",
+    "soilConditionLabel": "Soil Condition Summary",
+    "soilConditionPlaceholder": "e.g., Loamy soil, pH 6.5, good drainage...",
+    "environmentalDataLabel": "Environmental Sensor Data",
+    "environmentalDataPlaceholder": "e.g., Temp: 25C, Humidity: 80%...",
+    "historicalDataLabel": "Historical Pest Data",
+    "historicalDataPlaceholder": "e.g., Previous outbreaks, types of pests...",
+    "analyzingButton": "Analyzing",
+    "identifyButton": "Identify Risk Zones",
+    "confidence": "Confidence",
+    "analysisComplete": "AI Analysis Complete",
+    "riskZonesIdentified": "Risk Zones Identified",
+    "toast": {
+      "error": {
+        "title": "Error identifying pest risk"
+      },
+      "fileError": {
+        "title": "Error reading file",
+        "description": "There was a problem reading the uploaded file."
+      }
+    }
+  },
+  "soilConditions": {
+    "title": "Soil Condition Summary",
+    "description": "Live sensor data from Field A-12.",
+    "nutrients": {
+      "moisture": "Moisture",
+      "ph": "pH Level",
+      "nitrogen": "Nitrogen (N)",
+      "phosphorus": "Phosphorus (P)",
+      "potassium": "Potassium (K)"
+    }
+  },
+  "spectralHealthMap": {
+    "title": "Spectral Health Map",
+    "description": "Field A-12 - Updated 5 minutes ago",
+    "legend": {
+      "stressed": "Stressed",
+      "moderate": "Moderate",
+      "healthy": "Healthy"
+    }
+  },
+  "temporalTrends": {
+    "title": "Temporal Trends",
+    "description": "NDVI - Past 6 Months"
+  },
+  "vegetationStress": {
+    "title": "Vegetation Stress Prediction",
+    "description": "Upload field data to predict vegetation stress and disease risk using AI.",
+    "fieldIdLabel": "Field ID",
+    "fieldIdPlaceholder": "e.g., A-12",
+    "spectralImageLabel": "Spectral Image",
+    "environmentalDataLabel": "Environmental Data",
+    "environmentalDataPlaceholder": "e.g., Soil moisture, temperature...",
+    "historicalDataLabel": "Historical Data",
+    "historicalDataPlaceholder": "e.g., Past yields, soil test results...",
+    "predictingButton": "Predicting",
+    "predictButton": "Predict Stress",
+    "stressLevel": "Stress Level",
+    "diseaseRisk": "Disease Risk",
+    "evidenceSummary": "Evidence Summary",
+    "recommendations": "Recommendations",
+    "toast": {
+      "error": {
+        "title": "Error predicting stress"
+      },
+      "fileError": {
+        "title": "Error reading file",
+        "description": "There was a problem reading the uploaded file."
+      }
+    }
+  },
+  "months": {
+    "january": "January",
+    "february": "February",
+    "march": "March",
+    "april": "April",
+    "may": "May",
+    "june": "June"
+  },
+  "footer": {
+    "rights": "All rights reserved."
+  },
+  "page": {
+    "pricing": {
+      "title": "Pricing coming soon"
+    },
+    "contact": {
+      "title": "Contact us section coming soon"
     }
   }
 }

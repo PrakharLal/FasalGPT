@@ -5,7 +5,16 @@
     "pricing": "মূল্য নির্ধারণ",
     "contact": "যোগাযোগ",
     "login": "লগইন",
-    "getStarted": "শুরু করুন"
+    "getStarted": "শুরু করুন",
+    "languages": {
+      "en": "English",
+      "hi": "हिंदी",
+      "bn": "বাংলা",
+      "ta": "தமிழ்",
+      "te": "తెలుగు",
+      "mr": "मराठी",
+      "pa": "ਪੰਜਾਬੀ"
+    }
   },
   "hero": {
     "title": [
@@ -17,6 +26,166 @@
     "cta": {
       "start": "বিশ্লেষণ শুরু করুন",
       "learnMore": "আরও জানুন"
+    }
+  },
+  "login": {
+    "title": "আবার স্বাগতম!",
+    "description": "আপনার ফসালজিপিটি ড্যাশবোর্ড অ্যাক্সেস করতে সাইন ইন করুন।",
+    "emailLabel": "ইমেল",
+    "emailPlaceholder": "farmer@example.com",
+    "passwordLabel": "পাসওয়ার্ড",
+    "signInButton": "সাইন ইন করুন",
+    "signingIn": "সাইন ইন করা হচ্ছে",
+    "noAccount": "আপনার কি অ্যাকাউন্ট নেই?",
+    "signUpLink": "সাইন আপ করুন",
+    "toast": {
+      "success": {
+        "title": "লগইন সফল",
+        "description": "আবার স্বাগতম!"
+      },
+      "error": {
+        "title": "লগইন ব্যর্থ হয়েছে"
+      }
+    }
+  },
+  "signup": {
+    "title": "একটি অ্যাকাউন্ট তৈরি করুন",
+    "description": "ফসালজিপিটি-তে যোগ দিন এবং আপনার খামার অপ্টিমাইজ করা শুরু করুন।",
+    "emailLabel": "ইমেল",
+    "emailPlaceholder": "farmer@example.com",
+    "passwordLabel": "পাসওয়ার্ড",
+    "signUpButton": "সাইন আপ করুন",
+    "creatingAccount": "অ্যাকাউন্ট তৈরি করা হচ্ছে",
+    "haveAccount": "ইতিমধ্যে একটি অ্যাকাউন্ট আছে?",
+    "signInLink": "সাইন ইন করুন",
+    "toast": {
+      "success": {
+        "title": "অ্যাকাউন্ট তৈরি হয়েছে",
+        "description": "ফসালজিপিটি-তে স্বাগতম!"
+      },
+      "error": {
+        "title": "সাইন আপ ব্যর্থ হয়েছে"
+      }
+    }
+  },
+  "anomalyAlerts": {
+    "title": "অসঙ্গতি সতর্কতা",
+    "description": "আপনার ক্ষেতের জন্য অগ্রাধিকার বিজ্ঞপ্তি।",
+    "alerts": [
+      {
+        "title": "উচ্চ নাইট্রোজেন স্ট্রেস",
+        "description": "ক্ষেত্র A-12 উচ্চ নাইট্রোজেন স্ট্রেসের লক্ষণ দেখাচ্ছে।",
+        "field": "ক্ষেত্র A-12"
+      },
+      {
+        "title": "কম মাটির আর্দ্রতা",
+        "description": "ক্ষেত্র B-7 এর জোন 3-এ অবিলম্বে সেচ প্রয়োজন।",
+        "field": "ক্ষেত্র B-7"
+      },
+      {
+        "title": "কীটপতঙ্গ সতর্কতা: এফিডস",
+        "description": "এফিড আক্রমণের জন্য অনুকূল পরিস্থিতি সনাক্ত করা হয়েছে।",
+        "field": "উত্তর সেক্টর"
+      }
+    ],
+    "priority": {
+      "high": "উচ্চ",
+      "medium": "মধ্যম",
+      "priority": "অগ্রাধিকার"
+    }
+  },
+  "pestRisk": {
+    "title": "কীটপতঙ্গ ঝুঁকি অঞ্চল সনাক্তকরণ",
+    "description": "কীটপতঙ্গ प्रकोपের জন্য অনুকূল পরিস্থিতি সনাক্ত করতে ক্ষেত্রের ডেটা আপলোড করুন।",
+    "spectralMapLabel": "স্পেকট্রাল হেলথ ম্যাপ",
+    "soilConditionLabel": "মাটির অবস্থার সারাংশ",
+    "soilConditionPlaceholder": "যেমন, দোআঁশ মাটি, পিএইচ 6.5, ভাল নিষ্কাশন...",
+    "environmentalDataLabel": "পরিবেশগত সেন্সর ডেটা",
+    "environmentalDataPlaceholder": "যেমন, তাপমাত্রা: 25C, আর্দ্রতা: 80%...",
+    "historicalDataLabel": "ঐতিহাসিক কীটপতঙ্গ ডেটা",
+    "historicalDataPlaceholder": "যেমন, পূর্ববর্তী प्रकोप, কীটপতঙ্গের প্রকার...",
+    "analyzingButton": "বিশ্লেষণ করা হচ্ছে",
+    "identifyButton": "ঝুঁকি অঞ্চল সনাক্ত করুন",
+    "confidence": "আত্মবিশ্বাস",
+    "analysisComplete": "এআই বিশ্লেষণ সম্পন্ন",
+    "riskZonesIdentified": "ঝুঁকি অঞ্চল সনাক্ত করা হয়েছে",
+    "toast": {
+      "error": {
+        "title": "কীটপতঙ্গ ঝুঁকি সনাক্ত করতে ত্রুটি"
+      },
+      "fileError": {
+        "title": "ফাইল পড়তে ত্রুটি",
+        "description": "আপলোড করা ফাইলটি পড়তে একটি সমস্যা হয়েছে।"
+      }
+    }
+  },
+  "soilConditions": {
+    "title": "মাটির অবস্থার সারাংশ",
+    "description": "ক্ষেত্র A-12 থেকে লাইভ সেন্সর ডেটা।",
+    "nutrients": {
+      "moisture": "আর্দ্রতা",
+      "ph": "পিএইচ স্তর",
+      "nitrogen": "নাইট্রোজেন (N)",
+      "phosphorus": "ফসফরাস (P)",
+      "potassium": "পটাসিয়াম (K)"
+    }
+  },
+  "spectralHealthMap": {
+    "title": "স্পেকট্রাল হেলথ ম্যাপ",
+    "description": "ক্ষেত্র A-12 - 5 মিনিট আগে আপডেট করা হয়েছে",
+    "legend": {
+      "stressed": "চাপग्रस्त",
+      "moderate": "মাঝারি",
+      "healthy": "স্বাস্থ্যকর"
+    }
+  },
+  "temporalTrends": {
+    "title": "সাময়িক প্রবণতা",
+    "description": "NDVI - গত 6 মাস"
+  },
+  "vegetationStress": {
+    "title": "উদ্ভিজ্জ স্ট্রেস পূর্বাভাস",
+    "description": "উদ্ভিজ্জ স্ট্রেস এবং রোগের ঝুঁকি পূর্বাভাস দিতে ক্ষেত্রের ডেটা আপলোড করুন।",
+    "fieldIdLabel": "ক্ষেত্র আইডি",
+    "fieldIdPlaceholder": "যেমন, A-12",
+    "spectralImageLabel": "স্পেকট্রাল চিত্র",
+    "environmentalDataLabel": "পরিবেশগত ডেটা",
+    "environmentalDataPlaceholder": "যেমন, মাটির আর্দ্রতা, তাপমাত্রা...",
+    "historicalDataLabel": "ঐতিহাসিক ডেটা",
+    "historicalDataPlaceholder": "যেমন, অতীত ফলন, মাটি পরীক্ষার ফলাফল...",
+    "predictingButton": "পূর্বাভাস করা হচ্ছে",
+    "predictButton": "স্ট্রেস পূর্বাভাস দিন",
+    "stressLevel": "স্ট্রেস স্তর",
+    "diseaseRisk": "রোগের ঝুঁকি",
+    "evidenceSummary": "প্রমাণ সারাংশ",
+    "recommendations": "সুপারিশ",
+    "toast": {
+      "error": {
+        "title": "স্ট্রেস পূর্বাভাসে ত্রুটি"
+      },
+      "fileError": {
+        "title": "ফাইল পড়তে ত্রুটি",
+        "description": "আপলোড করা ফাইলটি পড়তে একটি সমস্যা হয়েছে।"
+      }
+    }
+  },
+  "months": {
+    "january": "জানুয়ারী",
+    "february": "ফেব্রুয়ারী",
+    "march": "মার্চ",
+    "april": "এপ্রিল",
+    "may": "মে",
+    "june": "জুন"
+  },
+  "footer": {
+    "rights": "সর্বস্বত্ব সংরক্ষিত।"
+  },
+  "page": {
+    "pricing": {
+      "title": "মূল্য নির্ধারণ শীঘ্রই আসছে"
+    },
+    "contact": {
+      "title": "আমাদের সাথে যোগাযোগ করুন বিভাগ শীঘ্রই আসছে"
     }
   }
 }

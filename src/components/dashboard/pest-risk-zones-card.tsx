@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useState } from 'react';
@@ -15,6 +16,7 @@ import { Button } from '@/components/ui/button';
 import { useToast } from '@/hooks/use-toast';
 import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert';
 import { Loader2, Bug } from 'lucide-react';
+import { useTranslation } from '@/hooks/use-translation';
 
 const FormSchema = z.object({
   spectralHealthMapDataUri: z.any().refine(fileList => fileList.length === 1, 'Spectral health map is required.'),
@@ -29,6 +31,7 @@ export function PestRiskZonesCard() {
   const [loading, setLoading] = useState(false);
   const [result, setResult] = useState<IdentifyPestRiskZonesOutput | null>(null);
   const { toast } = useToast();
+  const { t } = useTranslation();
 
   const form = useForm<FormValues>({
     resolver: zodResolver(FormSchema),
@@ -61,7 +64,7 @@ export function PestRiskZonesCard() {
         console.error(error);
         toast({
           variant: 'destructive',
-          title: 'Error identifying pest risk',
+          title: t('pestRisk.toast.error.title'),
           description: error instanceof Error ? error.message : "An unexpected error occurred.",
         });
       } finally {
@@ -72,8 +75,8 @@ export function PestRiskZonesCard() {
     reader.onerror = () => {
         toast({
             variant: 'destructive',
-            title: 'Error reading file',
-            description: "There was a problem reading the uploaded file.",
+            title: t('pestRisk.toast.fileError.title'),
+            description: t('pestRisk.toast.fileError.description'),
         });
         setLoading(false);
     }
@@ -84,8 +87,8 @@ export function PestRiskZonesCard() {
   return (
     <Card className="glass-effect">
       <CardHeader>
-        <CardTitle>Pest Risk Zone Identification</CardTitle>
-        <CardDescription>Upload field data to identify conditions conducive to pest outbreaks.</CardDescription>
+        <CardTitle>{t('pestRisk.title')}</CardTitle>
+        <CardDescription>{t('pestRisk.description')}</CardDescription>
       </CardHeader>
       <Form {...form}>
         <form onSubmit={form.handleSubmit(onSubmit)}>
@@ -96,7 +99,7 @@ export function PestRiskZonesCard() {
                 name="spectralHealthMapDataUri"
                 render={() => (
                   <FormItem>
-                    <FormLabel>Spectral Health Map</FormLabel>
+                    <FormLabel>{t('pestRisk.spectralMapLabel')}</FormLabel>
                     <FormControl>
                       <Input type="file" accept="image/*" {...fileRef} />
                     </FormControl>
@@ -109,9 +112,9 @@ export function PestRiskZonesCard() {
                 name="soilConditionSummary"
                 render={({ field }) => (
                   <FormItem>
-                    <FormLabel>Soil Condition Summary</FormLabel>
+                    <FormLabel>{t('pestRisk.soilConditionLabel')}</FormLabel>
                     <FormControl>
-                      <Textarea placeholder="e.g., Loamy soil, pH 6.5, good drainage..." {...field} />
+                      <Textarea placeholder={t('pestRisk.soilConditionPlaceholder')} {...field} />
                     </FormControl>
                     <FormMessage />
                   </FormItem>
@@ -124,9 +127,9 @@ export function PestRiskZonesCard() {
                 name="environmentalSensorData"
                 render={({ field }) => (
                   <FormItem>
-                    <FormLabel>Environmental Sensor Data</FormLabel>
+                    <FormLabel>{t('pestRisk.environmentalDataLabel')}</FormLabel>
                     <FormControl>
-                      <Textarea placeholder="e.g., Temp: 25C, Humidity: 80%..." {...field} />
+                      <Textarea placeholder={t('pestRisk.environmentalDataPlaceholder')} {...field} />
                     </FormControl>
                     <FormMessage />
                   </FormItem>
@@ -137,9 +140,9 @@ export function PestRiskZonesCard() {
                 name="historicalPestData"
                 render={({ field }) => (
                   <FormItem>
-                    <FormLabel>Historical Pest Data</FormLabel>
+                    <FormLabel>{t('pestRisk.historicalDataLabel')}</FormLabel>
                     <FormControl>
-                      <Textarea placeholder="e.g., Previous outbreaks, types of pests..." {...field} />
+                      <Textarea placeholder={t('pestRisk.historicalDataPlaceholder')} {...field} />
                     </FormControl>
                     <FormMessage />
                   </FormItem>
@@ -152,15 +155,15 @@ export function PestRiskZonesCard() {
               {loading ? (
                 <>
                   <Loader2 className="mr-2 h-4 w-4 animate-spin" />
-                  Analyzing...
+                  {t('pestRisk.analyzingButton')}...
                 </>
               ) : (
-                'Identify Risk Zones'
+                t('pestRisk.identifyButton')
               )}
             </Button>
             {result && (
               <div className="text-sm text-muted-foreground">
-                Confidence: <span className="font-bold text-foreground">{(result.confidenceLevel * 100).toFixed(0)}%</span>
+                {t('pestRisk.confidence')}: <span className="font-bold text-foreground">{(result.confidenceLevel * 100).toFixed(0)}%</span>
               </div>
             )}
           </CardFooter>
@@ -170,9 +173,9 @@ export function PestRiskZonesCard() {
         <CardContent>
           <Alert>
             <Bug className="h-4 w-4" />
-            <AlertTitle>AI Analysis Complete</AlertTitle>
+            <AlertTitle>{t('pestRisk.analysisComplete')}</AlertTitle>
             <AlertDescription className="prose prose-sm dark:prose-invert max-w-none">
-              <h3 className="text-base font-semibold mt-2">Risk Zones Identified</h3>
+              <h3 className="text-base font-semibold mt-2">{t('pestRisk.riskZonesIdentified')}</h3>
               <p>{result.riskZones}</p>
             </AlertDescription>
           </Alert>

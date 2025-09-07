@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useState } from 'react';
@@ -16,6 +17,7 @@ import { useToast } from '@/hooks/use-toast';
 import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert';
 import { Loader2, Leaf, ShieldCheck } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
+import { useTranslation } from '@/hooks/use-translation';
 
 const FormSchema = z.object({
   spectralDataUri: z.any().refine(fileList => fileList.length === 1, 'Spectral image is required.'),
@@ -41,6 +43,7 @@ export function VegetationStressCard() {
   const [loading, setLoading] = useState(false);
   const [result, setResult] = useState<PredictVegetationStressOutput | null>(null);
   const { toast } = useToast();
+  const { t } = useTranslation();
 
   const form = useForm<FormValues>({
     resolver: zodResolver(FormSchema),
@@ -73,7 +76,7 @@ export function VegetationStressCard() {
         console.error(error);
         toast({
           variant: 'destructive',
-          title: 'Error predicting stress',
+          title: t('vegetationStress.toast.error.title'),
           description: error instanceof Error ? error.message : "An unexpected error occurred.",
         });
       } finally {
@@ -84,8 +87,8 @@ export function VegetationStressCard() {
     reader.onerror = () => {
         toast({
             variant: 'destructive',
-            title: 'Error reading file',
-            description: "There was a problem reading the uploaded file.",
+            title: t('vegetationStress.toast.fileError.title'),
+            description: t('vegetationStress.toast.fileError.description'),
         });
         setLoading(false);
     }
@@ -96,8 +99,8 @@ export function VegetationStressCard() {
   return (
     <Card className="glass-effect">
       <CardHeader>
-        <CardTitle>Vegetation Stress Prediction</CardTitle>
-        <CardDescription>Upload field data to predict vegetation stress and disease risk using AI.</CardDescription>
+        <CardTitle>{t('vegetationStress.title')}</CardTitle>
+        <CardDescription>{t('vegetationStress.description')}</CardDescription>
       </CardHeader>
       <Form {...form}>
         <form onSubmit={form.handleSubmit(onSubmit)}>
@@ -108,9 +111,9 @@ export function VegetationStressCard() {
                 name="fieldId"
                 render={({ field }) => (
                   <FormItem>
-                    <FormLabel>Field ID</FormLabel>
+                    <FormLabel>{t('vegetationStress.fieldIdLabel')}</FormLabel>
                     <FormControl>
-                      <Input placeholder="e.g., A-12" {...field} />
+                      <Input placeholder={t('vegetationStress.fieldIdPlaceholder')} {...field} />
                     </FormControl>
                     <FormMessage />
                   </FormItem>
@@ -121,7 +124,7 @@ export function VegetationStressCard() {
                 name="spectralDataUri"
                 render={() => (
                   <FormItem>
-                    <FormLabel>Spectral Image</FormLabel>
+                    <FormLabel>{t('vegetationStress.spectralImageLabel')}</FormLabel>
                     <FormControl>
                       <Input type="file" accept="image/*" {...fileRef} />
                     </FormControl>
@@ -136,9 +139,9 @@ export function VegetationStressCard() {
                 name="environmentalData"
                 render={({ field }) => (
                   <FormItem>
-                    <FormLabel>Environmental Data</FormLabel>
+                    <FormLabel>{t('vegetationStress.environmentalDataLabel')}</FormLabel>
                     <FormControl>
-                      <Textarea placeholder="e.g., Soil moisture, temperature..." {...field} />
+                      <Textarea placeholder={t('vegetationStress.environmentalDataPlaceholder')} {...field} />
                     </FormControl>
                     <FormMessage />
                   </FormItem>
@@ -149,9 +152,9 @@ export function VegetationStressCard() {
                 name="historicalData"
                 render={({ field }) => (
                   <FormItem>
-                    <FormLabel>Historical Data</FormLabel>
+                    <FormLabel>{t('vegetationStress.historicalDataLabel')}</FormLabel>
                     <FormControl>
-                      <Textarea placeholder="e.g., Past yields, soil test results..." {...field} />
+                      <Textarea placeholder={t('vegetationStress.historicalDataPlaceholder')} {...field} />
                     </FormControl>
                     <FormMessage />
                   </FormItem>
@@ -164,10 +167,10 @@ export function VegetationStressCard() {
               {loading ? (
                 <>
                   <Loader2 className="mr-2 h-4 w-4 animate-spin" />
-                  Predicting...
+                  {t('vegetationStress.predictingButton')}...
                 </>
               ) : (
-                'Predict Stress'
+                t('vegetationStress.predictButton')
               )}
             </Button>
           </CardFooter>
@@ -177,25 +180,25 @@ export function VegetationStressCard() {
         <CardContent className="space-y-4">
             <div className="flex flex-wrap gap-4 items-center">
                 <div className="flex items-center gap-2">
-                    <span className="font-medium">Stress Level:</span>
+                    <span className="font-medium">{t('vegetationStress.stressLevel')}:</span>
                     <Badge variant={getBadgeVariant(result.stressLevel)}>{result.stressLevel}</Badge>
                 </div>
                 <div className="flex items-center gap-2">
-                    <span className="font-medium">Disease Risk:</span>
+                    <span className="font-medium">{t('vegetationStress.diseaseRisk')}:</span>
                     <Badge variant={getBadgeVariant(result.diseaseRisk)}>{result.diseaseRisk}</Badge>
                 </div>
             </div>
 
           <Alert>
             <Leaf className="h-4 w-4" />
-            <AlertTitle>Evidence Summary</AlertTitle>
+            <AlertTitle>{t('vegetationStress.evidenceSummary')}</AlertTitle>
             <AlertDescription>
               {result.evidence}
             </AlertDescription>
           </Alert>
           <Alert variant="default" className="bg-primary/10">
             <ShieldCheck className="h-4 w-4 text-primary" />
-            <AlertTitle className="text-primary">Recommendations</AlertTitle>
+            <AlertTitle className="text-primary">{t('vegetationStress.recommendations')}</AlertTitle>
             <AlertDescription>
               {result.recommendations}
             </AlertDescription>

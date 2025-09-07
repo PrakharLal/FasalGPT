@@ -1,4 +1,6 @@
 
+'use client';
+
 import Link from "next/link";
 import { Logo } from "@/components/icons";
 import { Github, Twitter } from "lucide-react";

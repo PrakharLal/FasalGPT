@@ -7,6 +7,7 @@ import { PT_Sans } from 'next/font/google';
 import { ThemeProvider } from '@/components/theme-provider';
 import { AuthProvider } from '@/hooks/use-auth';
 import { Footer } from '@/components/layout/footer';
+import { TranslationProvider } from '@/hooks/use-translation';
 
 const ptSans = PT_Sans({
   subsets: ['latin'],
@@ -38,13 +39,15 @@ export default function RootLayout({
           enableSystem
           disableTransitionOnChange
         >
-          <AuthProvider>
-            <div className="relative flex min-dvh flex-col">
-              <main className="flex-1">{children}</main>
-              <Footer />
-            </div>
-            <Toaster />
-          </AuthProvider>
+          <TranslationProvider>
+            <AuthProvider>
+              <div className="relative flex min-dvh flex-col">
+                <main className="flex-1">{children}</main>
+                <Footer />
+              </div>
+              <Toaster />
+            </AuthProvider>
+          </TranslationProvider>
         </ThemeProvider>
       </body>
     </html>

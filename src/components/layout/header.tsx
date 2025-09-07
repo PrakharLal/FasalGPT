@@ -3,7 +3,7 @@
 
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
-import { CircleUser, Moon, Sun, Menu, LogOut } from 'lucide-react';
+import { CircleUser, Moon, Sun, Menu, LogOut, Languages } from 'lucide-react';
 import { useTheme } from 'next-themes';
 import { Logo } from '@/components/icons';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
@@ -17,17 +17,19 @@ import {
   DropdownMenuTrigger,
 } from '@/components/ui/dropdown-menu';
 import { useRouter } from 'next/navigation';
-
-const menuItems = [
-  { href: '#features', label: 'Features' },
-  { href: '#pricing', label: 'Pricing' },
-  { href: '#contact', label: 'Contact' },
-];
+import { useTranslation } from '@/hooks/use-translation';
 
 export function Header() {
   const { setTheme, theme } = useTheme();
   const { user, signOut } = useAuth();
   const router = useRouter();
+  const { t, setLanguage } = useTranslation();
+
+  const menuItems = [
+    { href: '#features', label: t('header.features') },
+    { href: '#pricing', label: t('header.pricing') },
+    { href: '#contact', label: t('header.contact') },
+  ];
 
   const handleSignOut = async () => {
     await signOut();
@@ -86,6 +88,22 @@ export function Header() {
         </Sheet>
 
         <div className="flex flex-1 items-center justify-end space-x-2">
+          <DropdownMenu>
+            <DropdownMenuTrigger asChild>
+              <Button variant="ghost" size="icon" aria-label="Language switcher">
+                <Languages className="h-5 w-5" />
+              </Button>
+            </DropdownMenuTrigger>
+            <DropdownMenuContent align="end">
+              <DropdownMenuItem onClick={() => setLanguage('en')}>
+                English
+              </DropdownMenuItem>
+              <DropdownMenuItem onClick={() => setLanguage('hi')}>
+                हिंदी
+              </DropdownMenuItem>
+            </DropdownMenuContent>
+          </DropdownMenu>
+
           <Button
             variant="ghost"
             size="icon"
@@ -114,12 +132,12 @@ export function Header() {
             </DropdownMenu>
           ) : (
             <Link href="/login">
-                <Button variant="outline">Login</Button>
+                <Button variant="outline">{t('header.login')}</Button>
             </Link>
           )}
 
           <Link href="#dashboard">
-            <Button>Get Started</Button>
+            <Button>{t('header.getStarted')}</Button>
           </Link>
         </div>
       </div>

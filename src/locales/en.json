@@ -1,0 +1,22 @@
+
+{
+  "header": {
+    "features": "Features",
+    "pricing": "Pricing",
+    "contact": "Contact",
+    "login": "Login",
+    "getStarted": "Get Started"
+  },
+  "hero": {
+    "title": [
+      "AI-Powered Precision Agriculture",
+      "AI-Powered Crop Monitoring",
+      "AI-Powered Pest Detection"
+    ],
+    "subtitle": "Harnessing the power of AI to bring sustainable and profitable farming to every Indian farmer.",
+    "cta": {
+      "start": "Start Analysis",
+      "learnMore": "Learn More"
+    }
+  }
+}

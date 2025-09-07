@@ -4,8 +4,13 @@
 import { createContext, useContext, useState, ReactNode, useEffect } from 'react';
 import en from '@/locales/en.json';
 import hi from '@/locales/hi.json';
+import bn from '@/locales/bn.json';
+import ta from '@/locales/ta.json';
+import te from '@/locales/te.json';
+import mr from '@/locales/mr.json';
+import pa from '@/locales/pa.json';
 
-const translations = { en, hi };
+const translations = { en, hi, bn, ta, te, mr, pa };
 
 type Language = keyof typeof translations;
 

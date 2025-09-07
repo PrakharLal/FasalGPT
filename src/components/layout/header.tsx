@@ -101,6 +101,21 @@ export function Header() {
               <DropdownMenuItem onClick={() => setLanguage('hi')}>
                 हिंदी
               </DropdownMenuItem>
+               <DropdownMenuItem onClick={() => setLanguage('bn')}>
+                বাংলা
+              </DropdownMenuItem>
+               <DropdownMenuItem onClick={() => setLanguage('ta')}>
+                தமிழ்
+              </DropdownMenuItem>
+               <DropdownMenuItem onClick={() => setLanguage('te')}>
+                తెలుగు
+              </DropdownMenuItem>
+               <DropdownMenuItem onClick={() => setLanguage('mr')}>
+                मराठी
+              </DropdownMenuItem>
+               <DropdownMenuItem onClick={() => setLanguage('pa')}>
+                ਪੰਜਾਬੀ
+              </DropdownMenuItem>
             </DropdownMenuContent>
           </DropdownMenu>
 
